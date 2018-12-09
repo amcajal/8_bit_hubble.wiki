@@ -1,9 +1,9 @@
 RESOURCES   
 ==========   
    
-This page contains the main references and resources used during the application development. Take into consideration that not ALL   
-links found in the project are listed here. When the scope of the reference is small, it is directly inserted in the Markdown code.   
+This page contains the main references and resources used during the application development. Take into consideration that not ALL links found in the project are listed here. When the scope of the reference is small, it is directly inserted in the Markdown code.   
    
+A special mention is [Wikipedia](https://en.wikipedia.org/wiki/Main_Page), which is used extensively in all the documents of this project. One of the greatests webpages in the whole Internet. Please, take a moment and consider to [make a donation](https://donate.wikimedia.org/w/index.php?title=Special:LandingPage&country=ES&uselang=en&utm_medium=sidebar&utm_source=donate&utm_campaign=C13_en.wikipedia.org) to such amazing source of knowledge.
 ___   
 **id**: 1       
 **Title**: LibPNG official webpage      
