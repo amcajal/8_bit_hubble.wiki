@@ -21,6 +21,6 @@ Thus, the elements involved in this process are:
 The spreadsheet contains detailed instructions on how to create new sprites, and it includes several working examples.
 It is very easy to add new sprites! Some of the current ones are shown below:
 
-@TODO
+![8bh_sprite_collage](https://github.com/amcajal/8_bit_hubble/blob/master/project/doc/media/8bh_sprite_collage.png)
 
 As a final note: this method of sprite design is somewhat similar to the [Digitizer System from Sega](https://segaretro.org/Digitizer_System).
