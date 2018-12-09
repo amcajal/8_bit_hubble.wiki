@@ -20,13 +20,6 @@ Thereby, libraries are listed here too.
 
 **Software**
    
-<style>
-table, th, td {
-    border: 1px solid black;
-    text-align: left;
-    padding: 8px;
-}
-</style>
 
 <table style="width:100%">
     <tr>
@@ -37,116 +30,116 @@ table, th, td {
     <tr>
         <td>GNU Make</td>
         <td>Compilation automatization tool of choice</td>
-        <td>See <a href="@TODO">References</a>, 9 </td>
+        <td>See <a href="https://github.com/amcajal/8_bit_hubble/wiki/References">References</a>, 9 </td>
     </tr>
     <tr>
         <td>GNU GCC</td>
         <td>Compiler of choice for the project</td>
-        <td>See <a href="@TODO">References</a>, 10 </td>
+        <td>See <a href="https://github.com/amcajal/8_bit_hubble/wiki/References">References</a>, 10 </td>
     </tr>
     <tr>
         <td>GNU GDB</td>
         <td>Debugging tool of choice</td>
-        <td>See <a href="@TODO">References</a>, 11 </td>
+        <td>See <a href="https://github.com/amcajal/8_bit_hubble/wiki/References">References</a>, 11 </td>
     </tr>
     <tr>
         <td>GNU Gprof</td>
         <td>Profiling tool of choice</td>
-        <td>See <a href="@TODO">References</a>, 12 </td>
+        <td>See <a href="https://github.com/amcajal/8_bit_hubble/wiki/References">References</a>, 12 </td>
     </tr>
     <tr>
         <td>gcov</td>
         <td>Code Coverage tool of choice</td>
-        <td>See <a href="@TODO">References</a>, 13 </td>
+        <td>See <a href="https://github.com/amcajal/8_bit_hubble/wiki/References">References</a>, 13 </td>
     </tr>
     <tr>
         <td>pkg-config</td>
         <td>Helper tool for compilation process</td>
-        <td>See <a href="@TODO">References</a>, 14 </td>
+        <td>See <a href="https://github.com/amcajal/8_bit_hubble/wiki/References">References</a>, 14 </td>
     </tr>
     <tr>
         <td>LCOV</td>
         <td>Enhanced capabilities for GNU tools</td>
-        <td>See <a href="@TODO">References</a>, 15 </td>
+        <td>See <a href="https://github.com/amcajal/8_bit_hubble/wiki/References">References</a>, 15 </td>
     </tr>
     <tr>
         <td>Flawfinder</td>
         <td>Source code analysis tool</td>
-        <td>See <a href="@TODO">References</a>, 16 </td>
+        <td>See <a href="https://github.com/amcajal/8_bit_hubble/wiki/References">References</a>, 16 </td>
     </tr>
     <tr>
         <td>Cppcheck</td>
         <td>Static C and C++ code analysis</td>
-        <td>See <a href="@TODO">References</a>, 17 </td>
+        <td>See <a href="https://github.com/amcajal/8_bit_hubble/wiki/References">References</a>, 17 </td>
     </tr>
     <tr>
         <td>LibPNG</td>
         <td>Library of choice to work with PNG images</td>
-        <td>See <a href="@TODO">References</a>, 1 </td>
+        <td>See <a href="https://github.com/amcajal/8_bit_hubble/wiki/References">References</a>, 1 </td>
     </tr>
     <tr>
         <td>LibGTK</td>
         <td>Library of choice for GUI development</td>
-        <td>See <a href="@TODO">References</a>, 4 </td>
+        <td>See <a href="https://github.com/amcajal/8_bit_hubble/wiki/References">References</a>, 4 </td>
     </tr>
     <tr>
         <td>GNU Bash</td>
         <td>Shell of choice for the project</td>
-        <td>See <a href="@TODO">References</a>, 19 </td>
+        <td>See <a href="https://github.com/amcajal/8_bit_hubble/wiki/References">References</a>, 19 </td>
     </tr>
     <tr>
         <td>Notepad++</td>
         <td>Text editor of choice for Windows OS</td>
-        <td>See <a href="@TODO">References</a>, 20 </td>
+        <td>See <a href="https://github.com/amcajal/8_bit_hubble/wiki/References">References</a>, 20 </td>
     </tr>
     <tr>
         <td>Geany</td>
         <td>Text editor of choice for Raspbian OS</td>
-        <td>See <a href="@TODO">References</a>, 21 </td>
+        <td>See <a href="https://github.com/amcajal/8_bit_hubble/wiki/References">References</a>, 21 </td>
     </tr>
     <tr>
         <td>Epiphany web browser</td>
         <td>Web browser of choice for Raspbian OS</td>
-        <td>See <a href="@TODO">References</a>, 22 </td>
+        <td>See <a href="https://github.com/amcajal/8_bit_hubble/wiki/References">References</a>, 22 </td>
     </tr>
     <tr>
         <td>Firefox web browser</td>
         <td>Web browser of choice for Windows OS</td>
-        <td>See <a href="@TODO">References</a>, 23 </td>
+        <td>See <a href="https://github.com/amcajal/8_bit_hubble/wiki/References">References</a>, 23 </td>
     </tr>
     <tr>
         <td>Python 2.7</td>
         <td>Scripting programming language of choice for miscellaneous tasks</td>
-        <td>See <a href="@TODO">References</a>, 18 </td>
+        <td>See <a href="https://github.com/amcajal/8_bit_hubble/wiki/References">References</a>, 18 </td>
     </tr>
     <tr>
         <td>Git</td> 
         <td>VCS of choice for the project.</td>  
-        <td>See <a href="@TODO">References</a>, 24 </td>
+        <td>See <a href="https://github.com/amcajal/8_bit_hubble/wiki/References">References</a>, 24 </td>
     </tr>
     <tr>
         <td>GitHub</td>
         <td>Repository hosting service of choice</td>
-        <td>See <a href="@TODO">References</a>, 25 </td>  
+        <td>See <a href="https://github.com/amcajal/8_bit_hubble/wiki/References">References</a>, 25 </td>  
     </tr>
     <tr>
         <td>Bitbucket</td>
         <td>Secondary Repository hosting service (used in the app pre-release)</td>
-        <td>See <a href="@TODO">References</a>, 26</td>    
+        <td>See <a href="https://github.com/amcajal/8_bit_hubble/wiki/References">References</a>, 26</td>    
     </tr>
     <tr>
         <td>Draw.io</td> 
         <td>Generation of UML diagrams, block diagrams, and othe visual representations.</td> 
-        <td>See <a href="@TODO">References</a>, 27</td>   
+        <td>See <a href="https://github.com/amcajal/8_bit_hubble/wiki/References">References</a>, 27</td>   
     </tr>
     <tr>
         <td>GIMP</td>
         <td>Graphic design tool for the project, and PNG visualizer.</td> 
-        <td>See <a href="@TODO">References</a>, 28</td> 
+        <td>See <a href="https://github.com/amcajal/8_bit_hubble/wiki/References">References</a>, 28</td> 
     </tr>
     <tr>
-        <td bgcolor="#FFe500">Microsoft Excel</td>
-        <td bgcolor="#FFe500">[Sprite design](@TODO)</td>
-        <td bgcolor="#FFe500">See <a href="@TODO">References</a>, 30 </td>
+        <td>Microsoft Excel</td>
+        <td><a href="https://github.com/amcajal/8_bit_hubble/wiki/Page-5:-Sprite-design">Sprite Design</a></td>
+        <td>See <a href="https://github.com/amcajal/8_bit_hubble/wiki/References">References</a>, 30 </td>
     </tr>
 </table>
