@@ -6,7 +6,7 @@ branches follows [this approach](https://nvie.com/posts/a-successful-git-branchi
 The project content is organized in the following [5S Methodology](https://en.wikipedia.org/wiki/5S_(methodology)) directory hierarchy. 
 The goal is to provide a directory structure that is easy to follow and where "everything has a place, and there is a place for everything".
 
-![8-Bit Hubble_dir_structure](@https://github.com/amcajal/8_bit_hubble/blob/master/project/doc/media/8bh_directory_hierarchy.png)
+![8-Bit Hubble_dir_structure](https://github.com/amcajal/8_bit_hubble/blob/master/project/doc/media/8bh_directory_hierarchy.png)
 
 Below, a description of each folder:
 
