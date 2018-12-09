@@ -17,7 +17,7 @@ and TMNT Turtles in Time serve as inspiration for the sprites of the application
 - [Bob Ross](https://en.wikipedia.org/wiki/Bob_Ross), the legendary painter. 
 The "wet-on-wet" technique, used by Ross, serve as model to
 the application algorithms (a kind of [Painter's Algorithm](https://en.wikipedia.org/wiki/Painter%27s_algorithm). 
-A comparison between Ross famous catchphrases and the algorithm [can be seen here.](@TODO)
+A comparison between Ross famous catchphrases and the algorithm [can be seen here.](https://github.com/amcajal/8_bit_hubble/wiki/Page-6:-Bob-Ross-Algorithm)
 
 The application is fully developed in the C programing language. Besides the "kernel" code, the two main libraries used by the application
 are the GTK library -for the GUI version-, and the libPNG, that handles the creation of the PNG images.
