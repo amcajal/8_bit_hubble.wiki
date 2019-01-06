@@ -138,6 +138,11 @@ Thereby, libraries are listed here too.
         <td>See <a href="https://github.com/amcajal/8_bit_hubble/wiki/References">References</a>, 28</td> 
     </tr>
     <tr>
+        <td>Travis CI</td>
+        <td>Continuos Integration (CI) service of choice for the project</td> 
+        <td>See <a href="https://github.com/amcajal/8_bit_hubble/wiki/References">References</a>, 31</td> 
+    </tr>
+    <tr>
         <td>Microsoft Excel</td>
         <td><a href="https://github.com/amcajal/8_bit_hubble/wiki/Page-5:-Sprite-design">Sprite Design</a></td>
         <td>See <a href="https://github.com/amcajal/8_bit_hubble/wiki/References">References</a>, 30 </td>
